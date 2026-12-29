@@ -143,7 +143,7 @@ function copyFallback(text) {
 		    object-position: center top;
 		    transform: translate3d(0, 0, 0);
 		    will-change: transform;
-		    filter: brightness(1.08) contrast(1.08);
+		    filter: brightness(0.75) contrast(1.15);
 		}
 		.overlay {
 		    position: absolute;
@@ -151,9 +151,9 @@ function copyFallback(text) {
 		    pointer-events: none;
 		    background: linear-gradient(
 		        to bottom,
-		        rgba(5, 25, 34, 0.35) 0%,
-		        rgba(5, 25, 34, 0.18) 55%,
-		        rgba(5, 25, 34, 0.72) 100%
+		        rgba(5, 25, 34, 0.55) 0%,
+		        rgba(5, 25, 34, 0.78) 55%,
+		        var(--brand-bg-dark) 95%
 		    );
 		}
         .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 2px; }
