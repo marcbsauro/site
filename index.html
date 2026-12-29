@@ -190,24 +190,11 @@ function copyFallback(text) {
         .article-body p { margin-bottom: 1.5rem; line-height: 1.8; color: #334155; }
         .article-body ul { list-style-type: disc; margin-left: 1.5rem; margin-bottom: 1.5rem; }
         .article-body li { margin-bottom: 0.75rem; padding-left: 0.5rem; }
-		.section-label {
-		            font-size: 15px;
-		            font-weight: 800;
-		            text-transform: uppercase;
-		            letter-spacing: 0.25em;
-		            color: #ffffff;
-		            margin-bottom: 2.5rem;
-		            opacity: 0.95;
-		            text-shadow: 0 2px 10px rgba(5, 25, 34, 0.95), 0 0 2px rgba(0, 0, 0, 0.9);
-		        }
-		        main p, main h4, .exp-linkedin-link {
-		            text-shadow: 0 1px 8px rgba(5, 25, 34, 0.9);
-		        }
-		        .portrait-large { max-width: 90vw; max-height: 70vh; border-radius: 4px; border: 2px solid var(--brand-accent); box-shadow: 0 20px 50px rgba(0,0,0,0.5); object-fit: contain; }
-		   		.flex-shrink-0 { flex-shrink: 0; }
-				@media (prefers-reduced-motion: reduce) {
-		            #zoom-bg { height: 100%; transform: none; will-change: auto; }
-				}
+		.section-label { font-size: 15px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.25em; color: #bfdbfe; margin-bottom: 2.5rem; opacity: 0.85; }        .portrait-large { max-width: 90vw; max-height: 70vh; border-radius: 4px; border: 2px solid var(--brand-accent); box-shadow: 0 20px 50px rgba(0,0,0,0.5); object-fit: contain; }
+   		.flex-shrink-0 { flex-shrink: 0; }
+		@media (prefers-reduced-motion: reduce) {
+    #zoom-bg { height: 100%; transform: none; will-change: auto; }
+		}
 	</style>
 </head>
 <body>
@@ -293,9 +280,7 @@ function copyFallback(text) {
                 <div class="mt-12 text-center">
                     <a href="https://www.linkedin.com/in/marcbsauro/" target="_blank" class="btn-social" id="exp-linkedin-btn">
                         <svg class="w-5 h-5 fill-current mr-3" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                        <a href="https://www.linkedin.com/in/marcbsauro/" target="_blank" rel="noopener noreferrer"
-   class="exp-linkedin-link inline-flex items-center gap-2 mt-8 px-4 py-2 bg-[#051922]/75 backdrop-blur-md border border-[#00AEBD]/40 rounded-sm text-xs font-bold uppercase tracking-[0.15em] text-white hover:border-[#00AEBD] hover:bg-[#051922] transition-all"
-   data-key="exp-linkedin">
+                        <span data-key="exp-linkedin"></span>
                     </a>
                 </div>
             </section>
