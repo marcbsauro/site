@@ -391,10 +391,13 @@ function copyFallback(text) {
 				"skill3": "Veille Technologique & Marché",
 				"skill4": "Transformation & Exécution",
                 "services-label": "Expertises",
-                "srv1-title": "Diagnostic Stratégique", "srv1-desc": "Analyse critique des modèles d'affaires et identification des leviers d'optimisation pour sécuriser la rentabilité.",
-                "srv2-title": "Architecture de Solutions", "srv2-desc": "Conception de cadres opérationnels et technologiques alignés sur les objectifs de croissance de l'organisation.",
-                "srv3-title": "Direction Stratégique", "srv3-desc": "Pilotage de la stratégie numérique et direction des redressements opérationnels pour concrétiser la vision d'entreprise.",
-				"exp-label": "Parcours", "exp-linkedin": "Voyez mon expérience complet sur LinkedIn",
+                "srv1-title": "Écosystèmes d'Innovation & Partenariats",
+				"srv1-desc": "Structurer et piloter des portefeuilles de collaborations stratégiques avec les universités, les centres de recherche et l'industrie, tout en maximisant l'effet de levier des subventions (Mitacs, CRSNG).",
+				"srv2-title": "Stratégie, Veille & Gouvernance IA",
+				"srv2-desc": "Cartographier les tendances scientifiques et technologiques émergentes (analyses de marché, évaluation de fournisseurs) pour bâtir des feuilles de route IA conformes, gouvernées et rentables.",
+				"srv3-title": "Orchestration & Réalisation de Valeur",
+				"srv3-desc": "Aligner les parties prenantes transversales (experts IA, produits, juridique, approvisionnement, direction) afin de défendre le ROI à long terme et accélérer l'adoption du changement.",
+				"exp-label": "Parcours", "exp-linkedin": "Voyez mon parcours complet sur LinkedIn",
 				"articles-label": "Analyses & Réflexions", "read-more": "Lire l'analyse complète", "close-reader": "Fermer",
 				"latest-badge": "Dernière publication", "visit-site": "Site web", "discuss-social": "Commentez sur LinkedIn", "share": "Partager", "other-articles": "Autres publications", "load-more": "Voir plus", "load-less": "Voir moins",
 				"cta-title": "Connectons nos perspectives.",
@@ -850,8 +853,8 @@ function copyFallback(text) {
 
         window.addEventListener('scroll', () => {
             const scroll = window.scrollY;
-            const zoomBg = document.getElementById('zoom-bg');
-            if(zoomBg) zoomBg.style.transform = `scale(${1 + (scroll * 0.00025)})`;
+			const zoomBg = document.getElementById('zoom-bg');
+			if(zoomBg) zoomBg.style.transform = `scale(${1 + (scroll * 0.00025)})`;
             document.querySelectorAll('section').forEach(sec => {
                 if(sec.getBoundingClientRect().top < window.innerHeight * 0.95) sec.classList.add('visible');
             });
